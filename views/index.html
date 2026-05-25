@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Upload Image</title>
+</head>
+<body>
+
+<h2>Upload Image</h2>
+
+<form action="/submit" method="POST" enctype="multipart/form-data">
+
+    <input type="text" name="name" placeholder="Image name" required>
+    <br><br>
+
+    <select name="category" required>
+        <option value="vegetables">Vegetables</option>
+        <option value="fruits">Fruits</option>
+        <option value="animals">Animals</option>
+        <option value="jobs">Jobs</option>
+        <option value="colours">Colours</option>
+    </select>
+
+    <br><br>
+
+    <input type="file" name="photo" required>
+
+    <br><br>
+
+    <button type="submit">Upload</button>
+
+</form>
+
+<br>
+
+<a href="/gallery">Go to Gallery</a>
+
+</body>
+</html>
